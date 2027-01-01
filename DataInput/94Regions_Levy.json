@@ -2737,6 +2737,14 @@
               2012.811
             ]
           }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1230.0,
+              2050.0
+            ]
+          }
         }
       }
     },
@@ -2900,6 +2908,14 @@
             "image_position": [
               1310.4032,
               1191.35291
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1320.0,
+              1200.0
             ]
           }
         }
@@ -3068,6 +3084,14 @@
             "image_position": [
               1288.578,
               849.7138
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1300.0,
+              800.0
             ]
           }
         }
@@ -3351,6 +3375,14 @@
             "image_position": [
               1374.9812,
               1645.53186
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1360.0,
+              1700.0
             ]
           }
         }
@@ -4646,6 +4678,14 @@
               1836.3103
             ]
           }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1030.0,
+              1850.0
+            ]
+          }
         }
       }
     },
@@ -5103,6 +5143,14 @@
               957.7385
             ]
           }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1150.0,
+              1009.0
+            ]
+          }
         }
       }
     },
@@ -5359,6 +5407,14 @@
             "image_position": [
               1512.3645,
               1727.47449
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1463.0,
+              1775.0
             ]
           }
         }
@@ -5706,6 +5762,14 @@
               1569.95764
             ]
           }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1319.0,
+              1566.0
+            ]
+          }
         }
       }
     },
@@ -5971,6 +6035,14 @@
             "image_position": [
               726.4766,
               1687.69263
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              786.0,
+              1663.0
             ]
           }
         }
@@ -6938,6 +7010,14 @@
               1141.2655
             ]
           }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1124.0,
+              1124.0
+            ]
+          }
         }
       }
     },
@@ -7033,6 +7113,14 @@
             "image_position": [
               1282.12012,
               1157.60608
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1266.0,
+              1124.0
             ]
           }
         }
@@ -7572,6 +7660,14 @@
             "image_position": [
               1408.88464,
               1434.47815
+            ]
+          }
+        },
+        "bus_stop": {
+          "characteristics": {
+            "image_position": [
+              1447.054,
+              1441.0
             ]
           }
         }

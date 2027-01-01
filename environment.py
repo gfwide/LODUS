@@ -577,6 +577,11 @@ class EnvironmentGraph():
         for action in simplified_actions:
             self.consume_time_action(action, hour, time)
 
+        for plugin in self.loaded_plugins:
+            on_time_step = getattr(plugin, "on_time_step", None)
+            if callable(on_time_step):
+                on_time_step(hour, time)
+
         #merge all nodes coming from the same origin
         for node in self.node_list:
             self.merge_node(node)

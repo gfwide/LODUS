@@ -292,7 +292,13 @@ class SimulationLogger():
         for region in graph.region_list:
             region_f.write(f'{region.id};{region.position};{region.name};\n')
             for node in region.node_list:
-                node_f.write(f'{node.id};{node.get_characteristic("long_lat_position")};{node.get_unique_name()};\n')
+                position = node.characteristics.get(
+                    "long_lat_position",
+                    node.characteristics.get("image_position"),
+                )
+                if position is None:
+                    raise ValueError(f"Node {node.get_unique_name()} has no position for logging.")
+                node_f.write(f'{node.id};{position};{node.get_unique_name()};\n')
         region_f.close()
         node_f.close()
 
